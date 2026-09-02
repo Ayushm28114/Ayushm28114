@@ -1,5 +1,5 @@
 # 💫 About Me:
-Motivated and detail-oriented Computer Science student with a strong foundation in full stack development. Pro cient in<br>building responsive UIs and developing backend applications with Django. Skilled in version control (Git/GitHub) and<br>creating user-centric solutions. Eager to apply my technical skills and passion for learning to solve real-world problems and<br>contribute to a dynamic development team.
+Motivated and detail-oriented Computer Science student with a strong foundation in full stack development. Proficient in<br>building responsive UIs and developing backend applications with Django. Skilled in version control (Git/GitHub) and<br>creating user-centric solutions. Eager to apply my technical skills and passion for learning to solve real-world problems and<br>contribute to a dynamic development team.
 
 
 ## 🌐 Socials:
